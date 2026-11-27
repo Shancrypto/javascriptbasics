@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ES 6</title>
+</head>
+<body>
+<script>
+<!--    ecma script 6-->
+    var x = 100 //old js
+    let z = 10 //new js
+    const months = 12// mordern js
+    const PI = 22/7
+    //arrow functions
+    function add(a,b){
+       return a + b
+    }
+
+    const arrowAdd = (a,b,c)=> a + b + c
+    console.log(arrowAdd(1,2,3))
+    //Template Literals
+    let age = 88
+    let name = "Hilda"
+    let s = 'My name is ${name} and i am ${age} yrs'
+    //unpack data // destructure
+    let mpesa = {
+    phone:"0728220512",
+    code:"xytgfd",
+    date:"17/09/2007",
+    amount:200
+    }
+    let {amount, date, phone} = mpesa
+
+
+    console.log(amount,date,phone)
+
+</script>
+<script !src="js/es6.js"></script>
+
+</body>
+</html>
